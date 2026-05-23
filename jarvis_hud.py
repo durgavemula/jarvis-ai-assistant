@@ -1,7 +1,4 @@
-# ============================================
-#   JARVIS - Iron Man HUD Style Interface
-#   Full Screen HUD + Voice + AI Brain
-# ============================================
+
 from dotenv import load_dotenv
 load_dotenv()
 import tkinter as tk
